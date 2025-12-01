@@ -1,0 +1,48 @@
+
+dietx.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+v1
+  rotate: true
+  xy: 2, 2
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+v2
+  rotate: false
+  xy: 2, 52
+  size: 28, 74
+  orig: 28, 74
+  offset: 0, 0
+  index: -1
+v3
+  rotate: true
+  xy: 32, 76
+  size: 22, 54
+  orig: 22, 54
+  offset: 0, 0
+  index: -1
+v5
+  rotate: false
+  xy: 32, 100
+  size: 59, 26
+  orig: 59, 26
+  offset: 0, 0
+  index: -1
+v6
+  rotate: false
+  xy: 2, 15
+  size: 13, 35
+  orig: 13, 35
+  offset: 0, 0
+  index: -1
+v7
+  rotate: true
+  xy: 32, 52
+  size: 22, 54
+  orig: 22, 54
+  offset: 0, 0
+  index: -1

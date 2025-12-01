@@ -1,0 +1,18 @@
+{
+  "collision-matrix": [
+    [
+      true
+    ],
+    [
+      false,
+      false
+    ]
+  ],
+  "excluded-modules": [],
+  "group-list": [
+    "default",
+    "game"
+  ],
+  "design-resolution-width": 960,
+  "start-scene": "f3d026fa-65a5-4344-8097-7ec206dc20eb"
+}

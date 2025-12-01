@@ -1,0 +1,3 @@
+window.GameAssist = {
+    isPause : false
+}

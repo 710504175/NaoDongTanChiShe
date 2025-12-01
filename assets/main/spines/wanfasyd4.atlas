@@ -1,0 +1,83 @@
+
+wanfasyd4.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 454, 699
+  size: 27, 80
+  orig: 27, 80
+  offset: 0, 0
+  index: -1
+gwld
+  rotate: false
+  xy: 2, 209
+  size: 214, 54
+  orig: 214, 54
+  offset: 0, 0
+  index: -1
+m-jb1
+  rotate: false
+  xy: 378, 497
+  size: 63, 67
+  orig: 63, 67
+  offset: 0, 0
+  index: -1
+m-sh2
+  rotate: false
+  xy: 2, 265
+  size: 254, 299
+  orig: 254, 299
+  offset: 0, 0
+  index: -1
+m-shb5
+  rotate: false
+  xy: 828, 857
+  size: 71, 40
+  orig: 71, 40
+  offset: 0, 0
+  index: -1
+m-shb6
+  rotate: false
+  xy: 258, 369
+  size: 67, 74
+  orig: 67, 74
+  offset: 0, 0
+  index: -1
+m-shb6-1
+  rotate: false
+  xy: 454, 781
+  size: 134, 68
+  orig: 134, 68
+  offset: 0, 0
+  index: -1
+m-sl3
+  rotate: false
+  xy: 258, 445
+  size: 118, 119
+  orig: 118, 119
+  offset: 0, 0
+  index: -1
+m-sz4
+  rotate: false
+  xy: 2, 112
+  size: 104, 95
+  orig: 104, 95
+  offset: 0, 0
+  index: -1
+m7
+  rotate: false
+  xy: 454, 851
+  size: 372, 46
+  orig: 372, 46
+  offset: 0, 0
+  index: -1
+m8
+  rotate: false
+  xy: 2, 566
+  size: 450, 331
+  orig: 450, 331
+  offset: 0, 0
+  index: -1

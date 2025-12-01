@@ -1,0 +1,55 @@
+
+caidai.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jies0
+  rotate: false
+  xy: 2, 726
+  size: 1311, 779
+  orig: 1311, 779
+  offset: 0, 0
+  index: -1
+jies1
+  rotate: false
+  xy: 334, 692
+  size: 39, 32
+  orig: 39, 32
+  offset: 0, 0
+  index: -1
+jies2
+  rotate: false
+  xy: 1315, 1306
+  size: 40, 31
+  orig: 40, 31
+  offset: 0, 0
+  index: -1
+jies3
+  rotate: false
+  xy: 2, 550
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+jies4
+  rotate: false
+  xy: 1315, 1339
+  size: 159, 166
+  orig: 159, 166
+  offset: 0, 0
+  index: -1
+jies5
+  rotate: false
+  xy: 2, 591
+  size: 330, 133
+  orig: 330, 133
+  offset: 0, 0
+  index: -1
+x1
+  rotate: false
+  xy: 1476, 1473
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1

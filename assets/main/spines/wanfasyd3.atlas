@@ -1,0 +1,125 @@
+
+wanfasyd3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+MC-b17
+  rotate: false
+  xy: 2, 154
+  size: 142, 110
+  orig: 142, 110
+  offset: 0, 0
+  index: -1
+MC-b18
+  rotate: false
+  xy: 454, 553
+  size: 144, 107
+  orig: 144, 107
+  offset: 0, 0
+  index: -1
+MC-cz13
+  rotate: false
+  xy: 951, 947
+  size: 85, 92
+  orig: 85, 92
+  offset: 0, 0
+  index: -1
+MC-g20
+  rotate: false
+  xy: 951, 1194
+  size: 333, 333
+  orig: 333, 333
+  offset: 0, 0
+  index: -1
+MC-g21
+  rotate: false
+  xy: 2, 712
+  size: 947, 815
+  orig: 947, 815
+  offset: 0, 0
+  index: -1
+MC-j-bx14
+  rotate: false
+  xy: 1286, 1403
+  size: 76, 68
+  orig: 76, 68
+  offset: 0, 0
+  index: -1
+MC-j10
+  rotate: false
+  xy: 146, 240
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+MC-j11
+  rotate: false
+  xy: 1501, 1499
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+MC-j12
+  rotate: false
+  xy: 2, 85
+  size: 68, 67
+  orig: 68, 67
+  offset: 0, 0
+  index: -1
+MC-j15
+  rotate: false
+  xy: 1126, 1139
+  size: 95, 53
+  orig: 95, 53
+  offset: 0, 0
+  index: -1
+MC-j16
+  rotate: false
+  xy: 2, 266
+  size: 411, 111
+  orig: 411, 111
+  offset: 0, 0
+  index: -1
+MC-j9
+  rotate: false
+  xy: 809, 680
+  size: 27, 30
+  orig: 27, 30
+  offset: 0, 0
+  index: -1
+MC-xj19
+  rotate: false
+  xy: 951, 1041
+  size: 173, 151
+  orig: 173, 151
+  offset: 0, 0
+  index: -1
+MC22
+  rotate: false
+  xy: 454, 662
+  size: 353, 48
+  orig: 353, 48
+  offset: 0, 0
+  index: -1
+MC23
+  rotate: false
+  xy: 2, 379
+  size: 450, 331
+  orig: 450, 331
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy: 415, 297
+  size: 27, 80
+  orig: 27, 80
+  offset: 0, 0
+  index: -1
+kccj
+  rotate: false
+  xy: 1286, 1473
+  size: 213, 54
+  orig: 213, 54
+  offset: 0, 0
+  index: -1

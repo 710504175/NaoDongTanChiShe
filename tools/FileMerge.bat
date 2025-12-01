@@ -1,0 +1,2 @@
+python FileMerge.py
+pause

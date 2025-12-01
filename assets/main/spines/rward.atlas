@@ -1,0 +1,41 @@
+
+rward.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jl
+  rotate: false
+  xy: 2, 13
+  size: 49, 26
+  orig: 49, 26
+  offset: 0, 0
+  index: -1
+rward1
+  rotate: false
+  xy: 2, 41
+  size: 80, 22
+  orig: 80, 22
+  offset: 0, 0
+  index: -1
+z6
+  rotate: false
+  xy: 148, 93
+  size: 42, 45
+  orig: 42, 45
+  offset: 0, 0
+  index: -1
+zd8
+  rotate: false
+  xy: 2, 65
+  size: 144, 171
+  orig: 144, 171
+  offset: 0, 0
+  index: -1
+zz7
+  rotate: false
+  xy: 148, 140
+  size: 90, 96
+  orig: 90, 96
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+xxjli1.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tbx2
+  rotate: false
+  xy: 2, 2
+  size: 132, 133
+  orig: 132, 133
+  offset: 0, 0
+  index: -1
+tbxg
+  rotate: false
+  xy: 2, 137
+  size: 227, 226
+  orig: 227, 226
+  offset: 0, 0
+  index: -1
+xxx
+  rotate: false
+  xy: 231, 342
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1

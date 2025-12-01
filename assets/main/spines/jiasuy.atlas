@@ -1,0 +1,48 @@
+
+jiasuy.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+y1
+  rotate: false
+  xy: 44, 39
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+y2
+  rotate: false
+  xy: 100, 100
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+y3
+  rotate: false
+  xy: 66, 55
+  size: 31, 28
+  orig: 31, 28
+  offset: 0, 0
+  index: -1
+y4
+  rotate: false
+  xy: 2, 59
+  size: 62, 64
+  orig: 62, 64
+  offset: 0, 0
+  index: -1
+y5
+  rotate: false
+  xy: 66, 85
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+y6
+  rotate: false
+  xy: 2, 9
+  size: 40, 48
+  orig: 40, 48
+  offset: 0, 0
+  index: -1

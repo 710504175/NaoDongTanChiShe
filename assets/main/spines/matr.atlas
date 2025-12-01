@@ -1,0 +1,90 @@
+
+matr.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mt2
+  rotate: true
+  xy: 2, 56
+  size: 259, 150
+  orig: 259, 150
+  offset: 0, 0
+  index: -1
+mt3
+  rotate: true
+  xy: 328, 652
+  size: 214, 282
+  orig: 214, 282
+  offset: 0, 0
+  index: -1
+mt4
+  rotate: false
+  xy: 2, 646
+  size: 324, 220
+  orig: 324, 220
+  offset: 0, 0
+  index: -1
+mtg7
+  rotate: true
+  xy: 180, 392
+  size: 252, 42
+  orig: 252, 42
+  offset: 0, 0
+  index: -1
+qy4
+  rotate: true
+  xy: 154, 282
+  size: 33, 23
+  orig: 33, 23
+  offset: 0, 0
+  index: -1
+qy5
+  rotate: false
+  xy: 224, 621
+  size: 31, 23
+  orig: 31, 23
+  offset: 0, 0
+  index: -1
+shui1
+  rotate: false
+  xy: 2, 2
+  size: 32, 52
+  orig: 32, 52
+  offset: 0, 0
+  index: -1
+shui2
+  rotate: false
+  xy: 180, 362
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+tou6
+  rotate: false
+  xy: 2, 317
+  size: 176, 327
+  orig: 176, 327
+  offset: 0, 0
+  index: -1
+yan1
+  rotate: false
+  xy: 612, 797
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+yan2
+  rotate: false
+  xy: 706, 851
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+zui3
+  rotate: false
+  xy: 612, 814
+  size: 92, 52
+  orig: 92, 52
+  offset: 0, 0
+  index: -1

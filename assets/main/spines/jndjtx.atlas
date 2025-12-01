@@ -1,0 +1,27 @@
+
+jndjtx.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xxxxx
+  rotate: false
+  xy: 65, 106
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+xxxxx-1
+  rotate: false
+  xy: 2, 59
+  size: 61, 66
+  orig: 61, 66
+  offset: 0, 0
+  index: -1
+xxxxx-2
+  rotate: true
+  xy: 2, 2
+  size: 55, 58
+  orig: 55, 58
+  offset: 0, 0
+  index: -1

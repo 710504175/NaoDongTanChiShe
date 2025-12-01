@@ -1,0 +1,48 @@
+
+xxing1.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bjbx10
+  rotate: false
+  xy: 203, 229
+  size: 21, 22
+  orig: 21, 22
+  offset: 0, 0
+  index: -1
+bjbx12
+  rotate: false
+  xy: 2, 106
+  size: 199, 195
+  orig: 199, 195
+  offset: 0, 0
+  index: -1
+bjbx5
+  rotate: false
+  xy: 2, 48
+  size: 57, 56
+  orig: 57, 56
+  offset: 0, 0
+  index: -1
+bjbx7
+  rotate: false
+  xy: 61, 65
+  size: 49, 39
+  orig: 49, 39
+  offset: 0, 0
+  index: -1
+bjbx8
+  rotate: false
+  xy: 203, 253
+  size: 49, 48
+  orig: 49, 48
+  offset: 0, 0
+  index: -1
+bjbx9
+  rotate: false
+  xy: 2, 2
+  size: 51, 44
+  orig: 51, 44
+  offset: 0, 0
+  index: -1

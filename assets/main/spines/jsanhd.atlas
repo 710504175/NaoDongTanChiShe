@@ -1,0 +1,104 @@
+
+jsanhd.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bjbx0
+  rotate: false
+  xy: 1578, 197
+  size: 233, 57
+  orig: 233, 57
+  offset: 0, 0
+  index: -1
+bjbx0-1
+  rotate: false
+  xy: 2, 101
+  size: 573, 44
+  orig: 573, 44
+  offset: 0, 0
+  index: -1
+bjbx0-2
+  rotate: false
+  xy: 931, 205
+  size: 385, 49
+  orig: 385, 49
+  offset: 0, 0
+  index: -1
+jies10
+  rotate: true
+  xy: 2, 2
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+jies14
+  rotate: true
+  xy: 931, 37
+  size: 166, 325
+  orig: 166, 325
+  offset: 0, 0
+  index: -1
+jies15
+  rotate: true
+  xy: 931, 37
+  size: 166, 325
+  orig: 166, 325
+  offset: 0, 0
+  index: -1
+jies8-zi
+  rotate: false
+  xy: 2, 40
+  size: 232, 59
+  orig: 232, 59
+  offset: 0, 0
+  index: -1
+jies9
+  rotate: false
+  xy: 2, 147
+  size: 927, 107
+  orig: 927, 107
+  offset: 0, 0
+  index: -1
+ss22
+  rotate: false
+  xy: 1258, 147
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1
+wg-yan2
+  rotate: false
+  xy: 1578, 103
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1
+wg-yan3
+  rotate: false
+  xy: 577, 101
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+wg-zui4
+  rotate: false
+  xy: 236, 74
+  size: 42, 25
+  orig: 42, 25
+  offset: 0, 0
+  index: -1
+wg1
+  rotate: true
+  xy: 1318, 74
+  size: 180, 258
+  orig: 180, 258
+  offset: 0, 0
+  index: -1
+x1
+  rotate: false
+  xy: 1813, 222
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1

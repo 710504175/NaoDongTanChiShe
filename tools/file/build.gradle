@@ -1,0 +1,192 @@
+import org.apache.tools.ant.taskdefs.condition.Os
+
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion PROP_COMPILE_SDK_VERSION.toInteger()
+    buildToolsVersion PROP_BUILD_TOOLS_VERSION
+
+
+    def appNameCS = "狙击我最牛"
+    def appNameJF = "火柴人狙击大师"
+
+    productFlavors{
+
+        chensheng{
+            applicationId "com.chensheng.sticksnipe"
+            buildConfigField "boolean", "IS_BROADCAST", "false"
+            buildConfigField "boolean", "IS_HOMEBACKEXIT", "false"
+            buildConfigField "boolean", "IS_XIAPU", "false"
+            manifestPlaceholders = [
+                app_name:appNameCS
+            ]
+        }
+        jufeng{
+            applicationId "com.jufeng.sticksnipe"
+            buildConfigField "boolean", "IS_BROADCAST", "true"
+            buildConfigField "boolean", "IS_HOMEBACKEXIT", "false"
+            buildConfigField "boolean", "IS_XIAPU", "false"
+            manifestPlaceholders = [
+                app_name:appNameJF
+            ]
+        }
+    }
+
+    applicationVariants.all {
+        //判断是release还是debug版本
+        def buildType = it.buildType.name
+        def fileName
+        def channel = it.productFlavors[0].name
+        def createTime = new Date().format("YYYYMMdd", TimeZone.getTimeZone("GMT+08:00"))
+        if (buildType == "release") {
+            it.getPackageApplication().outputDirectory = new File(project.rootDir.absolutePath + "/apks/${it.productFlavors[0].applicationId}")
+        }
+        it.outputs.each {
+            if (buildType == "release") {
+                if (channel.indexOf("chensheng") != -1)
+                {
+                    fileName = "${appNameCS}_v${defaultConfig.versionName}_${createTime}.apk"
+                }
+                else if(channel.indexOf("jufeng") != -1)
+                {
+                    fileName = "${appNameJF}_v${defaultConfig.versionName}_${createTime}.apk"
+                }
+                println "outputApkName ：-------- ${fileName}"
+                //重新对apk命名(适用于Gradle4.0以下版本)
+                //it.outputFile = new File(it.outputFile.parent, fileName)
+                //重新对apk命名(适用于Gradle4.0（含）以上版本)
+                it.outputFileName = fileName
+            }
+        }
+    }
+
+    defaultConfig {
+        applicationId "org.cocos2d.demo"
+        minSdkVersion PROP_MIN_SDK_VERSION
+        targetSdkVersion PROP_TARGET_SDK_VERSION
+        versionCode 1
+        versionName "1.0"
+        flavorDimensions "versionCode"
+
+        externalNativeBuild {
+            ndkBuild {
+                if (!project.hasProperty("PROP_NDK_MODE") || PROP_NDK_MODE.compareTo('none') != 0) {
+                    // skip the NDK Build step if PROP_NDK_MODE is none
+                    targets 'cocos2djs'
+                    arguments 'NDK_TOOLCHAIN_VERSION=clang'
+
+                    def module_paths = [project.file("../../../cocos2d-x"),
+                                        project.file("../../../cocos2d-x/cocos"),
+                                        project.file("../../../cocos2d-x/external")]
+                    if (Os.isFamily(Os.FAMILY_WINDOWS)) {
+                        arguments 'NDK_MODULE_PATH=' + module_paths.join(";")
+                    }
+                    else {
+                        arguments 'NDK_MODULE_PATH=' + module_paths.join(':')
+                    }
+                    
+                    arguments '-j' + Runtime.runtime.availableProcessors()
+                }
+            }
+            ndk {
+                abiFilters PROP_APP_ABI.split(':')
+            }
+        }
+    }
+
+    sourceSets.main {
+        java.srcDirs "../src", "src"
+        res.srcDirs "../res", 'res'
+        jniLibs.srcDirs "../libs", 'libs'
+        manifest.srcFile "AndroidManifest.xml"
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            if (!project.hasProperty("PROP_NDK_MODE") || PROP_NDK_MODE.compareTo('none') != 0) {
+                // skip the NDK Build step if PROP_NDK_MODE is none
+                path "jni/Android.mk"
+            }
+        }
+    }
+
+    signingConfigs {
+
+       release {
+            if (project.hasProperty("RELEASE_STORE_FILE")) {
+                storeFile file(RELEASE_STORE_FILE)
+                storePassword RELEASE_STORE_PASSWORD
+                keyAlias RELEASE_KEY_ALIAS
+                keyPassword RELEASE_KEY_PASSWORD
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            debuggable false
+            jniDebuggable false
+            renderscriptDebuggable false
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            if (project.hasProperty("RELEASE_STORE_FILE")) {
+                signingConfig signingConfigs.release
+            }
+
+            externalNativeBuild {
+                ndkBuild {
+                    arguments 'NDK_DEBUG=0'
+                }
+            }
+        }
+
+        debug {
+            debuggable true
+            jniDebuggable true
+            renderscriptDebuggable true
+            externalNativeBuild {
+                ndkBuild {
+                    arguments 'NDK_DEBUG=1'
+                }
+            }
+        }
+    }
+}
+
+android.applicationVariants.all { variant ->
+    // delete previous files first
+    // delete "${buildDir}/intermediates/merged_assets/${variant.dirName}"
+    // Gradle 5.0以下
+    // delete variant.mergeAssets.outputDir
+    // Gradle 5.0以上
+    delete variant.mergeAssetsProvider.get().outputDir
+
+    variant.mergeAssets.doLast {
+        def sourceDir = "${buildDir}/../../../../.."
+
+        copy {
+            from "${sourceDir}"
+            include "assets/**"
+            include "src/**"
+            include "jsb-adapter/**"
+            into outputDir
+        }
+
+        copy {
+            from "${sourceDir}/main.js"
+            from "${sourceDir}/project.json"
+            into outputDir
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: '../libs', include: ['*.jar','*.aar'])
+    implementation fileTree(dir: 'libs', include: ['*.jar','*.aar'])
+    implementation fileTree(dir: "../../../cocos2d-x/cocos/platform/android/java/libs", include: ['*.jar'])
+    implementation project(':libcocos2dx')
+
+    implementation fileTree(dir: "../../../cocos2d-x/cocos/platform/android/java/libs", include: ['*.aar'])
+    implementation 'com.google.protobuf:protobuf-java:3.5.1'
+}
